@@ -1,1 +1,17 @@
-[]
+[
+    {
+        "nomor": "1",
+        "tipe": "VIP",
+        "status": "TERSEDIA"
+    },
+    {
+        "nomor": "2",
+        "tipe": "STANDAR",
+        "status": "TERSEDIA"
+    },
+    {
+        "nomor": "101",
+        "tipe": "VIP",
+        "status": "TERSEDIA"
+    }
+]

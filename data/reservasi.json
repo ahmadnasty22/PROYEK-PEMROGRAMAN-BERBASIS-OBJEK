@@ -1,1 +1,11 @@
-[]
+[
+    {
+        "id": "C626C699",
+        "tamu_id": "3EB1073F",
+        "nomor_kamar": "101",
+        "tgl_check_in": "2026-12-09",
+        "tgl_check_out": "2026-12-15",
+        "total_biaya": 1800000.0,
+        "status": "CHECK_IN"
+    }
+]
