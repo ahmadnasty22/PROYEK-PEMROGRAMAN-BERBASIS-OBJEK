@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Aplikasi Reservasi Penginapan
 
 Aplikasi CLI Python untuk mengelola kamar, tamu, reservasi, pembayaran, check-in/check-out, pembatalan, dan laporan. Data disimpan pada empat file JSON lokal.
@@ -71,4 +71,4 @@ Folder `data` dan file JSON dibuat otomatis saat aplikasi pertama kali dijalanka
 PROYEK MATA KULIAH PEMROGRAMAN BERBASIS OBJEK 
 STUDI KASUS RESERVASI PENGINAPAN
 
->>>>>>> ef5a65d8dad47be1642833829a531bef45577014
+
