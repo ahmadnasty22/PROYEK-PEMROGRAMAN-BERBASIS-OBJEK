@@ -1,3 +1,6 @@
+# PROYEK-PEMROGRAMAN-BERBASIS-OBJEK
+PROYEK MATA KULIAH PEMROGRAMAN BERBASIS OBJEK 
+STUDI KASUS RESERVASI PENGINAPAN
 # Aplikasi Reservasi Penginapan
 
 Aplikasi CLI Python untuk mengelola kamar, tamu, reservasi, pembayaran, check-in/check-out, pembatalan, dan laporan. Data disimpan pada empat file JSON lokal.
@@ -66,8 +69,6 @@ Folder `data` dan file JSON dibuat otomatis saat aplikasi pertama kali dijalanka
 3. Aturan validasi data tamu pada laporan menyebut data berupa huruf dan angka. Implementasi menggunakan validasi alfanumerik untuk nama, nomor HP, dan NIK sesuai bunyi aturan tersebut. Jika dosen/kelompok menghendaki format lebih spesifik, validasi dapat disesuaikan.
 4. File JSON yang belum ada dibuat otomatis. Jika JSON sudah ada tetapi rusak, aplikasi menampilkan pesan kesalahan agar data tidak tertimpa diam-diam.
 =======
-# PROYEK-PEMROGRAMAN-BERBASIS-OBJEK
-PROYEK MATA KULIAH PEMROGRAMAN BERBASIS OBJEK 
-STUDI KASUS RESERVASI PENGINAPAN
+
 
 
